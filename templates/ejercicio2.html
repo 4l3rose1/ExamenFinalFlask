@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Inicio de sesión</h2>
+        <form method="POST">
+            <label>Ingresa tu nombre</label>
+            <input type="text" name="usuario" required>
+
+            <label>Ingresa tu contraseña</label>
+            <input type="password" name="contrasena" required>
+
+            <button type="submit">Verificar</button>
+        </form>
+
+        {% if mensaje %}
+        <div class="resultado">
+            <p>{{ mensaje }}</p>
+        </div>
+        {% endif %}
+
+        <br>
+        <a href="/">Volver al inicio</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* Configuración basica de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    margin: 0;
+}
+
+/* Caja principal blanca (contenedores) */
+.container, .form-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 400px;
+}
+
+/* Titulos */
+h1, h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* --- ESTILOS DEL MENU PRINCIPAL --- */
+.botones {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Estilo base de los botones cuadrados grandes */
+.btn {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px; /* Bordes rectos/ligeramente redondeados como la imagen */
+}
+
+/* Colores específicos solicitados en el examen */
+.btn-ej1 {
+    background-color: #aa00aa; /* Morado similar a la imagen */
+}
+
+.btn-ej2 {
+    background-color: #99cc33; /* Verde limon similar a la imagen */
+}
+
+/* --- ESTILOS DE LOS FORMULARIOS --- */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Para que el padding no deforme el ancho */
+}
+
+/* Boton azul de "Calcular" o "Verificar" */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Resultados y Mensajes */
+.resultado {
+    margin-top: 20px;
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.resultado p {
+    margin: 5px 0;
+    color: #333;
+}
